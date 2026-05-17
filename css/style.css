@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Finlandica+Headline:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+:root {
+    --font-family: "Finlandica Headline", sans-serif;
+}
+
+button {
+    background-color: aquamarine;
+    color: black;
+    margin: 30px;
+}
+
+p {
+    background-color: aqua;
+    color: rgb(22, 21, 21);
+    text-decoration: underline;
+    margin: 30px;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bolder;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    border: double crimson;
+
+}
+h2 {
+    text-align: center;
+    margin: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-style: italic;
+    color: azure;
+}
+
